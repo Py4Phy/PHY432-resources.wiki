@@ -1,4 +1,4 @@
-Resources and notes for the [ASU PHY 4432 Computational Methods in Physics](https://py4phy.github.io/PHY432/) class.
+Resources and notes for the [ASU PHY 432 Computational Methods in Physics](https://py4phy.github.io/PHY432/) class.
 
 # Using your own laptop
 Follow the set-up instructions in [Setting up the environment](https://py4phy.github.io/PHY432/modules/setup_unix/environment_installation/).
