@@ -53,6 +53,18 @@ Then try out again to run `pip` or `python`.
 ### explanation
 Newer versions of [Anaconda do not add themselves to the Windows PATH](https://docs.anaconda.com/anaconda/faq#should-i-add-anaconda-to-the-windows-path) anymore. The installer for Anaconda3 now recommends users by default to NOT add anaconda path to Windows PATH environment variable and thus our installation instructions for windows lead to an installation with Anaconda3 not immediately accessible from the command line.
 
+### If the above did not work...
+The solution assumed that Anaconda3 was installed in your home directory `$HOME/Anaconda3`. This might not be the case and then this path needs to be changed.
+
+Check that there's an Anaconda3 installation:
+```bash
+ls $HOME/Anaconda3
+```
+should show a bunch of files. If you get *ls: cannot access '/c/Users/YOUR-USER-NAME/Anaconda3': No such file or directory* then your installation is in a different place.
+
+You must find out where that is and then use *that* path in `MYCONDA` above.
+
+
 ## start `atom` from the git-bash commandline
 ### Description
 It should be possible to launch the `atom` editor from bash in git-bash like
