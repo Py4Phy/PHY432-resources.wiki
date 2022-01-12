@@ -110,8 +110,8 @@ Then add it to your bash start up file:
 
    ```bash
    cat >> $HOME/.bash_profile << 'EOF'
-   # PHY494 add atom to PATH for git-bash
-   # see https://github.com/ASU-CompMethodsPhysics-PHY494/PHY494-resources/wiki/installation-troubleshooting
+   # PHY432 add atom to PATH for git-bash
+   # see https://github.com/Py4Phy/PHY432-resources/wiki/installation-troubleshooting
    MYATOMDIR="/c/Users/YOURNAME/AppData/Local/atom/app-X.Y.Z"
    export PATH="$PATH:$MYATOMDIR"
    unset MYATOMDIR
