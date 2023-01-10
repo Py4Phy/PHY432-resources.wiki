@@ -9,13 +9,14 @@ For additional help see also SoftwareCarpentry's [Configuration Problems and Sol
 ### description
 You opened git-bash and try to run the command
 ```
-pip install vpython
+python --version
 ```
 or
 ```
-python --version
+pip install vpython
 ```
-but you get an error such as _bash: pip: command not found_.
+
+but you get an error such as _bash: python: command not found_ or _bash: pip: command not found_.
 
 ### solution
 We are adding additional information to your bash shell startup file so that Anaconda will be found.
@@ -51,7 +52,7 @@ This solution assumes that **you installed Anaconda3 in the [default location](h
 Then try out again to run `pip` or `python`.
 
 ### explanation
-Newer versions of [Anaconda do not add themselves to the Windows PATH](https://docs.anaconda.com/anaconda/faq#should-i-add-anaconda-to-the-windows-path) anymore. The installer for Anaconda3 now recommends users by default to NOT add anaconda path to Windows PATH environment variable and thus our installation instructions for windows lead to an installation with Anaconda3 not immediately accessible from the command line.
+Newer versions of [Anaconda do not add themselves to the Windows PATH](https://docs.anaconda.com/anaconda/install/windows/) anymore. The installer for Anaconda3 now recommends users by default to NOT add anaconda path to Windows PATH environment variable and thus our installation instructions for windows lead to an installation with Anaconda3 not immediately accessible from the command line.
 
 ### If the above did not work...
 The solution assumed that Anaconda3 was installed in your home directory `$HOME/Anaconda3`. This might not be the case and then this path needs to be changed.
