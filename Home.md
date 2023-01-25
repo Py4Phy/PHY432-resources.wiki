@@ -5,6 +5,8 @@ Follow the set-up instructions in [Setting up the environment](https://py4phy.gi
 
 For the best experience use Linux or Mac OS X but Windows also works.
 
+A **Chromebook** can be operated under Linux, please see instructions under [[Setting up on Chromebook]].
+
 If you have **problems with the installation**, consult
 * [[installation troubleshooting]]
 * ask an instructor for help
