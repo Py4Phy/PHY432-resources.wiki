@@ -9,3 +9,8 @@ Please follow the instructions [https://code.visualstudio.com/blogs/2020/12/03/c
 Then follow the [instructions for Linux](https://py4phy.github.io/PHY432/modules/setup_unix/environment_installation/*linux) to install anaconda.
 
 You *should* have the `bash` shell and `git` already installed.
+
+If `git` is missing, install it with
+```bash
+sudo apt-get install git
+```
