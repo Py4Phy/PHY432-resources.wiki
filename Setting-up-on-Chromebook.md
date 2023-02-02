@@ -66,7 +66,7 @@ We generally follow the original [installation instructions for Linux](https://c
    2. Find the latest Python version (e.g., 3.10). 
    3. Look for the name **Miniconda3 Linux 64-bit**. 
    4. **Copy the link** (E.g. in Chrome, hover over the [Miniconda3 Linux 64-bit](https://repo.anaconda.com/miniconda/Miniconda3-py310_22.11.1-1-Linux-x86_64.sh) entry and from the context menu choose ''Copy Link Address''.) 
-5. In Terminal: type `wget` and then past the link: it should look like the following (but your link may be different)
+5. In Terminal: type `wget` and then **paste the URL**: it should look like the following (but your link may be different)
    ```bash
    wget https://repo.anaconda.com/miniconda/Miniconda3-py310_22.11.1-1-Linux-x86_64.sh
    ```
