@@ -6,6 +6,12 @@ In order to install software for the class on a **Chromebook** you need to
 
 Many of the instructions come from [Learning with VS Code on Chromebooks](https://code.visualstudio.com/blogs/2020/12/03/chromebook-get-started) (December 3, 2020) by Alessandro Segala [@ItalyPaleAle](https://twitter.com/ItalyPaleAle).
 
+-----
+
+The **ChromeOS installation instructions** can be found in the standard [Setting up the Environment for the Class](https://py4phy.github.io/PHY432/modules/setup_unix/environment_installation/) page.
+
+-----
+
 ## Enable Linux
 We found that you can enable Linux on Chromebook, and it will just work as a Linux system.
 Please follow the instructions [to enable Linux](https://code.visualstudio.com/blogs/2020/12/03/chromebook-get-started#_enable-linux-on-your-chromebook).
