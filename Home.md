@@ -13,11 +13,13 @@ If you have **problems with the installation**, consult
 
 # More Learning Resources
 ## Shell
+
 ## git
 * [MolSSI Best Practices: Git and GitHub](https://education.molssi.org/python-package-best-practices/index.html#git-and-github)
+
 ## Python
-If you want more **Python exercises**
-* [[Python tutorials]]
+* selection of [[Python tutorials]]
+* MolSSI [Python Scripting for Computational Molecular Science](https://education.molssi.org/python_scripting_cms/index.html)
 
 # Using ASU machines
 * During the class you will have a functioning laptop that we install.
